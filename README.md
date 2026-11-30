@@ -1,6 +1,8 @@
 
 #Finn.no Car Market Analytics & Telegram Notifier
 
+
+![О проекте](docs/10_tags.png)
 Technologies Used:                                                                
 
  Python.                                                               
