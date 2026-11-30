@@ -2,45 +2,7 @@
 #Finn.no Car Market Analytics & Telegram Notifier
 
 
-![О проекте](docs/10_tags.png)
-Technologies Used:                                                                
-
- Python.                                                               
- Playwright.                                                     
- BeautifulSoup4.                                             
- SQLite.                                                  
- Streamlit.                                                
- Pandas.                                      
- Telegram Bot API.                                                                                            
- Asyncio.
-
-Features:
- Scrapes cars from Finn.no. 
- Tracks price changes. 
- Removes inactive listings. 
- Sends Telegram notifications.
- Provides market analytics. 
- Supports automatic scheduled parsing. 
- 
-Architecture:   
- Finn.no -> 
- Playwright Parser -> 
- SQLite Database ->  
- Analytics Engine ->   
- Streamlit Dashboard ->  
- Telegram Notifications. 
-
-What I Learned:
- Designing a database without thinking
-  about future features leads to painful rewrites.
- User experience matters: sending 50 Telegram
-  messages is worse than sending one useful summary.
- Async code is not magic and still requires
-  proper limits and control.
- Large files become difficult to maintain                                                                                                             
-  much faster than expected.                                                                                                             
- Real-world websites constantly change,
-  so scraping solutions must be resilient.                                                                                                            
+![О проекте](docs/10_tags.png)                                                                                                           
                                                                                                               
 Локальный парсер и веб-панель аналитики авторынка Норвегии (Finn.no) на базе **Playwright**, **SQLite** и **Streamlit** с умными 
 Telegram-уведомлениями о новых объявлениях и снижении цен.
