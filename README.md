@@ -1,19 +1,45 @@
 
 #Finn.no Car Market Analytics & Telegram Notifier
 
-Technologies Used:          Features:                                      Architecture:                     What I Learned:
+Technologies Used:                                                                
 
- Python.                     Scrapes cars from Finn.no.                     Finn.no ->                        Designing a database without thinking
- Playwright.                 Tracks price changes.                          Playwright Parser ->             about future features leads to painful rewrites.
- BeautifulSoup4.             Removes inactive listings.                     SQLite Database ->                User experience matters: sending 50 Telegram
- SQLite.                     Sends Telegram notifications.                  Analytics Engine ->              messages is worse than sending one useful summary.
- Streamlit.                  Provides market analytics.                     Streamlit Dashboard ->            Async code is not magic and still requires
- Pandas.                     Supports automatic scheduled parsing.          Telegram Notifications.          proper limits and control.
- Telegram Bot API.                                                                                            Large files become difficult to maintain
- Asyncio.                                                                                                    much faster than expected.
-                                                                                                              Real-world websites constantly change,
-                                                                                                             so scraping solutions must be resilient.
-                
+ Python.                                                               
+ Playwright.                                                     
+ BeautifulSoup4.                                             
+ SQLite.                                                  
+ Streamlit.                                                
+ Pandas.                                      
+ Telegram Bot API.                                                                                            
+ Asyncio.
+
+Features:
+ Scrapes cars from Finn.no. 
+ Tracks price changes. 
+ Removes inactive listings. 
+ Sends Telegram notifications.
+ Provides market analytics. 
+ Supports automatic scheduled parsing. 
+ 
+Architecture:   
+ Finn.no -> 
+ Playwright Parser -> 
+ SQLite Database ->  
+ Analytics Engine ->   
+ Streamlit Dashboard ->  
+ Telegram Notifications. 
+
+What I Learned:
+ Designing a database without thinking
+  about future features leads to painful rewrites.
+ User experience matters: sending 50 Telegram
+  messages is worse than sending one useful summary.
+ Async code is not magic and still requires
+  proper limits and control.
+ Large files become difficult to maintain                                                                                                             
+  much faster than expected.                                                                                                             
+ Real-world websites constantly change,
+  so scraping solutions must be resilient.                                                                                                            
+                                                                                                              
 Локальный парсер и веб-панель аналитики авторынка Норвегии (Finn.no) на базе **Playwright**, **SQLite** и **Streamlit** с умными 
 Telegram-уведомлениями о новых объявлениях и снижении цен.
 
