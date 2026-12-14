@@ -1,0 +1,16 @@
+{
+    "enabled": true,
+    "bot_token": "9011850646:AAHEuSq8wJpd3W8v3X8roOPdwMAJQlTyfnA",
+    "chat_id": "1534553160",
+    "filters": {
+        "transmission": "Все",
+        "fuel": "Все",
+        "search": "",
+        "geo": "Все",
+        "min_year": 1969,
+        "max_year": 2028,
+        "max_mileage": 335000,
+        "min_price": 0,
+        "max_price": 0
+    }
+}
